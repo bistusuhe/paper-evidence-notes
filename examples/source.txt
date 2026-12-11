@@ -1,0 +1,10 @@
+Illustrative fragment. All values are invented for this interface example.
+
+Acquisition
+Only the shaded bench was used. Reference weights were measured in grams.
+
+Repeatability
+At 20 C, the median absolute error was 2 g on the shaded bench (12 repeat measurements).
+
+Scope
+Outdoor drift was not evaluated.
